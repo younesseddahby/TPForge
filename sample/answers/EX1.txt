@@ -1,0 +1,1 @@
+Reponse ecrite exercice 1: le programme lit deux nombres et affiche leur somme.
